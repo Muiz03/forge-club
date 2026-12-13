@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · FORGE Robotics</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314160f'/%3E%3Cpath d='M9 23V9h14v4h-9v2.5h7v4h-7V23H9Z' fill='%23e8431a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .err-page {
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 40px 24px;
+    background-image:
+      linear-gradient(to right, var(--line-soft) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--line-soft) 1px, transparent 1px);
+    background-size: 78px 78px;
+  }
+  .err-code {
+    font-family: var(--mono);
+    font-size: clamp(4rem, 18vw, 9rem);
+    line-height: 0.85;
+    letter-spacing: -0.05em;
+    color: var(--accent);
+    margin-bottom: 18px;
+  }
+  .err-page h1 {
+    font-size: clamp(1.4rem, 3.5vw, 2rem);
+    letter-spacing: -0.03em;
+    margin-bottom: 12px;
+  }
+  .err-page p {
+    color: var(--ink-soft);
+    max-width: 38ch;
+    margin: 0 auto 28px;
+  }
+</style>
+</head>
+<body>
+<main class="err-page">
+  <div>
+    <p class="err-code">404</p>
+    <h1>This one never made it out of the lab.</h1>
+    <p>The page you asked for doesn't exist — or it's still a sketch on a whiteboard.</p>
+    <a class="btn btn--solid" href="index.html">
+      Back to the club
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg>
+    </a>
+  </div>
+</main>
+</body>
+</html>
